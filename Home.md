@@ -6,4 +6,4 @@ Web10 - 모뉴먼트 갤러리의 개발 기록입니다.
 |-|-|-|-|
 |<img src="https://github.com/lybell-art.png" width=100/>|<img src="https://github.com/koseyeon.png" width=100/> |<img src="https://github.com/kddkdkk.png" width="100px"/>|<img src="https://github.com/Lipeya.png" width="100px"/>|
 |팀의 서기담당|팀의 맏형담당|팀의 꼬마담당|팀의 XX담당|
-|[Github](https://github.com/lybell-art)|[Github](https://github.com/lybell-art)|[Github](https://github.com/lybell-art)|[Github](https://github.com/Lipeya)|
+|[Github](https://github.com/lybell-art)|[Github](https://github.com/lybell-art)|[Github](https://github.com/kddkdkk)|[Github](https://github.com/Lipeya)|
