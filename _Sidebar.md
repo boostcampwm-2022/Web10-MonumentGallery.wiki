@@ -9,4 +9,8 @@
 <details>
 <summary>🏝️Ground Rule</summary>
 
+- 커밋 메세지 컨밴션
+- PR 컨밴션
+- branch 전략
+
 </details>
