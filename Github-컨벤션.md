@@ -43,6 +43,7 @@ Summary(한 일 요약),Context(하게된 배경),Description(어떤 것들을 �
 |feat/[*]|기능을 개발하는 브랜치|
 
 feat 브랜치에서, 세부기능 개발 시에는 - 를 활용한다.
+
 **branch 예시**
 ```
 feat/character-move 
