@@ -5,5 +5,5 @@ Web10 - 모뉴먼트 갤러리의 개발 기록입니다.
 |J215 한기종|J010 고세연|J154 이정욱|J155 이종찬|
 |-|-|-|-|
 |<img src="https://github.com/lybell-art.png" width=100/>|<img src="https://github.com/koseyeon.png" width=100/> |<img src="https://github.com/kddkdkk.png" width="100px"/>|<img src="https://github.com/Lipeya" width="100px"/>|
-|팀의 서기담당|팀의 맏형담당|팀의 XX담당|팀의 XX담당|
+|팀의 서기담당|팀의 맏형담당|팀의 꼬마담당|팀의 XX담당|
 |[Github](https://github.com/lybell-art)|[Github](https://github.com/lybell-art)|[Github](https://github.com/lybell-art)|[Github](https://github.com/lybell-art)|
