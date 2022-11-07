@@ -1,0 +1,2 @@
+- [Home](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki)
+- [데일리 회고](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki)
