@@ -7,6 +7,6 @@
 </details>
 
 <details>
-<summary>Ground Rule</summary>
+<summary>🏝️Ground Rule</summary>
 
 </details>
