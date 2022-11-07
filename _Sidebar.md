@@ -14,7 +14,7 @@
 <summary>🏝️Ground Rule</summary>
 
 - [우리가 협업하는 법](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki/Ground-Rule)
-- [Github 컨벤션](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki/Github-Convention)
+- [Github Convention](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki/Github-Convention)
 - [Code Convention](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki/Code-Convention)
 
 </details>
