@@ -25,14 +25,22 @@ var thisIsVarient = 456; //(X)
 ```
 ## 🧱함수, 블록
 - 함수는 함수 선언문으로 작성한다.
-- 함수의 중괄호 방식은 1tbs 방식을 사용한다.
+- 중괄호 방식은 Stroustrup 방식을 사용한다.
 ```javascript
 //(O)
 function func() {
 }
+if (x === 1) {
+}
+else {
+}
 //(X)
 const func = function()
 {
+}
+if (x === 1)
+{
+} else {
 }
 ```
 - 표현식이 1줄로 끝나는 블록은 중괄호를 생략할 수 있다.
