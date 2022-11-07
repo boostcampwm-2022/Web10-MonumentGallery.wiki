@@ -15,5 +15,6 @@
 
 - [Ground Rule](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki/Ground-Rule)
 - [Github 컨벤션](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki/Github-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [Code Convention](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki/Code-Convention)
 
 </details>
