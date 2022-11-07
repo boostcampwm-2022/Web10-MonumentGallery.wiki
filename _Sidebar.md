@@ -13,7 +13,7 @@
 <details>
 <summary>🏝️Ground Rule</summary>
 
-- [우리가 협업하는 법](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki/Ground-Rule)
+- [우리가 협업하는 법](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki/우리가-협업하는-법)
 - [Github Convention](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki/Github-Convention)
 - [Code Convention](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki/Code-Convention)
 
