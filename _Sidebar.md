@@ -1,6 +1,4 @@
-#### 🏠 [Home](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki)
-
-#### [Monument Gallery]()
+#### [Monument Gallery]((https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki))
 - Figma
 - something
 - [API 명세](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki/API-%EB%AA%85%EC%84%B8)
