@@ -1,1 +1,1 @@
-![image](https://user-images.githubusercontent.com/46295027/200255315-a598a193-86a4-4a69-9dcc-0e738fbab378.png){ : width="100%"}
+<img src="https://user-images.githubusercontent.com/46295027/200255315-a598a193-86a4-4a69-9dcc-0e738fbab378.png" width="100%"/>
