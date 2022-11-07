@@ -1,4 +1,4 @@
-### 🏠 [Home](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki)
+#### 🏠 [Home](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki)
 <details>
 <summary> 📔 데일리 회고</summary>
 
@@ -13,3 +13,5 @@
 - [Github 컨벤션](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki/PR-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 </details>
+
+#### API 명세
