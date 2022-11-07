@@ -7,8 +7,9 @@
 </details>
 
 <details>
-<summary><a src="https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki/Ground-Rule" >🏝️Ground Rule<a/></summary>
+<summary>🏝️Ground Rule</summary>
 
+- [Ground Rule](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki/Ground-Rule)
 - 커밋 메세지 컨벤션
 - PR 컨벤션
 - branch 전략
