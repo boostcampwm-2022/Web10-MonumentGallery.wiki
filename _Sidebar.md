@@ -1,5 +1,5 @@
 ## [Monument Gallery Wiki](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki)
-- 🎨 [Figma]()
+- 🎨 [Figma](https://www.figma.com/file/P69ERwdzdAbfQPTL81CsI1/Monument-Gallery-Figma?node-id=0%3A1)
 - something
 - [API 명세](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki/API-%EB%AA%85%EC%84%B8)
 
