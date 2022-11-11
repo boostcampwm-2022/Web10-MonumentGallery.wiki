@@ -23,7 +23,7 @@
 <details>
 <summary>개인 회고</summary>
 
-- [Week1]()
+- [Week1](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki/%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0---Week1)
 </details>
 
 <details>
