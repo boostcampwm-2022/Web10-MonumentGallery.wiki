@@ -15,7 +15,7 @@
 </details>
 
 <details>
-<summary>팀 회고</summary>
+<summary>팀 회고 / 개인 회고</summary>
 
 - [Week1]()
 </details>
