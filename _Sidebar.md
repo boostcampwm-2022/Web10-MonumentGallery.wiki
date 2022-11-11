@@ -22,3 +22,10 @@
 - [Code Convention](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki/Code-Convention)
 
 </details>
+
+<details>
+<summary> ⚙️ Tech Spec </summary>
+
+- [Monument Gallery Tech Sec](https://docs.google.com/document/d/1a8vpQ7ylzs3t5CGX9xyjogO-NdcoLd-5ze8_Glm3sqY/edit?usp=sharing)
+
+</details>
