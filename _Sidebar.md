@@ -6,7 +6,7 @@
 - ⚙️[기술적인 고민 모음](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81%EC%9D%B8-%EA%B3%A0%EB%AF%BC-%EB%AA%A8%EC%9D%8C)
 
 <details>
-<summary> 📔 데일리 회고</summary>
+<summary> 🕖 데일리 회고</summary>
 
 - 📖 [Day01](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki/2022-11-07)
 - 📖 [Day02](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki/2022-11-08)
@@ -15,7 +15,7 @@
 </details>
 
 <details>
-<summary> 🗓 팀 회고</summary>
+<summary> 📔 팀 회고</summary>
 
 - [Week1](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki/%ED%8C%80-%ED%9A%8C%EA%B3%A0---Week1)
 </details>
