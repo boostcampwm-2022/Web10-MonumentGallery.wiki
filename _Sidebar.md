@@ -17,7 +17,7 @@
 <details>
 <summary>팀 회고 / 개인 회고</summary>
 
-- [Week1]()
+- [Week1](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki/Week1)
 </details>
 
 <details>
