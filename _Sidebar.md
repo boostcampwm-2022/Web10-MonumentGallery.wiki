@@ -6,7 +6,9 @@
 - ⚙️[기술적인 고민 모음](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81%EC%9D%B8-%EA%B3%A0%EB%AF%BC-%EB%AA%A8%EC%9D%8C)
 <details>
 <summary> 스프린트 계획 회의</summary>
+
 - [2주차](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki/2022-11-14-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98) 
+
 </details>
 
 <details>
