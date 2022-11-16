@@ -2,6 +2,7 @@
 - 🖌️ [Figzam](https://www.figma.com/file/btAnJokysL4R2FwVQmOYe5/Untitled?node-id=0%3A1)
 - 🎨 [Figma](https://www.figma.com/file/P69ERwdzdAbfQPTL81CsI1/Monument-Gallery-Figma?node-id=0%3A1)
 - [프로덕트 Backlog](https://docs.google.com/spreadsheets/d/15mDbDFnj3BMJTB1uLR4bJLCHvN4-v5LybCadvXf5dL4/edit?usp=sharing)
+- [전체 태스크맵](https://www.figma.com/file/EVxNcg0NUzsI9CRY85cJ9L/Monument-Gallery-Task-Map?node-id=0%3A1&t=b0qOJF3sYBjK2xAw-1)
 - [API 명세](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki/API-%EB%AA%85%EC%84%B8)
 - ⚙️[기술적인 고민 모음](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81%EC%9D%B8-%EA%B3%A0%EB%AF%BC-%EB%AA%A8%EC%9D%8C)
 <details>
