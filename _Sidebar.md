@@ -15,8 +15,8 @@
 
 <details>
 <summary> 🕖 데일리 회고</summary>
-<ul>
-<li>
+<dl>
+<dd>
 <details>
   <summary> week1 </summary>
 
@@ -26,8 +26,8 @@
 - 📖 [Day04](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki/2022-11-10)
 
 </details>
-</li>
-
+</dd>
+</dl>
 <li>
 <details>
 <summary> week2 </summary>
