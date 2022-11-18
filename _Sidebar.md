@@ -24,11 +24,17 @@
 - 📖 [Day03](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki/2022-11-09)
 - 📖 [Day04](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki/2022-11-10)
 
-</details
+</details>
+
+<details>
+<summary> week2 </summary>
+
 - 📖 [Day06](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki/2022-11-14)
 - 📖 [Day07](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki/2022-11-15)
 - 📖 [Day08](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki/2022-11-16)
 - 📖 [Day09](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki/2022-11-17)
+
+</details>
 </details>
 
 <details>
