@@ -27,8 +27,7 @@
 
 </details>
 </dd>
-</dl>
-<li>
+<dd>
 <details>
 <summary> week2 </summary>
 
@@ -38,8 +37,8 @@
 - 📖 [Day09](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki/2022-11-17)
 
 </details>
-</li>
-</ul>
+</dd>
+</dl>
  
 </details>
 
