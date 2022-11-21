@@ -14,7 +14,7 @@
 </details>
 
 <details>
-<summary> 🕖 데일리 회고</summary>
+<summary> 🕖 데일리 회의</summary>
 <dl>
 <dd>
 <details>
