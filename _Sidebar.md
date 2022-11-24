@@ -82,6 +82,7 @@
 <summary> ⚙️ Tech Spec </summary>
 
 - [Monument Gallery Tech Spec](https://docs.google.com/document/d/1a8vpQ7ylzs3t5CGX9xyjogO-NdcoLd-5ze8_Glm3sqY/edit?usp=sharing)
-- [MongoDB Tech Spec](https://docs.google.com/document/d/1ePdV_CDBz56PHAATyPobtg36vIiPCfyaXpW9p11VpCU/edit?usp=sharing)
+- [MongoDB Tech Spec_v0.0.0](https://docs.google.com/document/d/1ePdV_CDBz56PHAATyPobtg36vIiPCfyaXpW9p11VpCU/edit?usp=sharing)
+- [MongoDB Tech Spec_v0.0.1](https://docs.google.com/document/d/1VBkP8ZBM_fV9S_AXURhkmdW7Eag8ed7aZdowEIFfBF0/edit?usp=sharing)
 
 </details>
