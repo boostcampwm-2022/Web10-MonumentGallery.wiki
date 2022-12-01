@@ -55,9 +55,9 @@
 <summary> week4 </summary>
 
 - 📖 [Day16](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki/2022-11-28)
-- 📖 [Day17]()
-- 📖 [Day18]()
-- 📖 [Day19]()
+- 📖 [Day17](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki/2022-11-29)
+- 📖 [Day18](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki/2022-11-30)
+- 📖 [Day19](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki/2022-12-01)
 
 </details>
 </dd>
