@@ -33,7 +33,7 @@ Summary(한 일 요약),Context(하게된 배경),Description(어떤 것들을 �
   authrization code getter 구현
   access token getter 구현
 ```
-## 🚥 Branch 전략
+## 🚥 git flow, Branch 전략
 **branch 타입 리스트**
 |타입|설명|
 |:---|:---|
