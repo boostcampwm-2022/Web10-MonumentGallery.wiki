@@ -1,5 +1,5 @@
 Web10 - 모뉴먼트 갤러리의 개발 기록입니다.
-웬만한 기록은 Notion에 업로드됩니다.
+웬만한 기록은 [Notion](https://boostcamp7-monolith.notion.site/Monument-Gallery-7d1239b321684fed94d4669bcee673f0)에 업로드됩니다.
 
 ## 팀 소개
 |[J215 한기종](https://github.com/lybell-art)|[J010 고세연](https://github.com/koseyeon)|[J154 이정욱](https://github.com/kddkdkk)|[J155 이종찬](https://github.com/Lipeya)|
