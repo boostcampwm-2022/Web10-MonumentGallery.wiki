@@ -76,6 +76,7 @@
 </details>
 </dd>
 <dd>
+<details>
 <summary> week6 </summary>
 
 - 📖 [Day26](https://github.com/boostcampwm-2022/Web10-MonumentGallery/wiki/2022-12-12)
